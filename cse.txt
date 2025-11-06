@@ -1,0 +1,5 @@
+phd
+mtech
+btech
+diploma
+post graduate diploma
